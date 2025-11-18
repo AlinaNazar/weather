@@ -26,6 +26,7 @@ const Data = () => {
                 setWeatherInfo({});
             });
 
+
     }
     return (
         <div>

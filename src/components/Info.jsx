@@ -6,6 +6,7 @@ const Info = () => {
             <p>Your city weather</p>
         </div>
     )
+
 }
 
 export default Info;

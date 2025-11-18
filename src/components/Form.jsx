@@ -8,6 +8,7 @@ const Form = ({getWeather}) => {
         getWeather(city);
     }
     return (
+
         <form onSubmit={handleClickSubmit}>
             <input type={"text"} name={"city"}/>
             <button type={'submit'}>Get Weather</button>

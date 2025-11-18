@@ -11,6 +11,7 @@ const Weather = ({weather, message}) => {
             <p>Pressure: {weather.pressure}</p>
             <p>Sunset: {weather.sunset?.toLocaleTimeString()}</p>
         </div>
+
     )
 }
 
